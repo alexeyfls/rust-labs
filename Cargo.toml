@@ -1,0 +1,17 @@
+[workspace]
+resolver = "3"
+members = ["labs/*"]
+
+[workspace.package]
+edition = "2024"
+version = "0.1.0"
+publish = false
+
+[workspace.dependencies]
+dhat = "0.3.3"
+
+[workspace.lints.rust]
+dead_code = "allow"
+
+[profile.release]
+debug = true
